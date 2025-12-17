@@ -1,6 +1,6 @@
 package com.example;
 
-public class CoronaDesinfector {
+public class CoronaDisinfection {
 
     private Announcer announcer = new ConsoleAnnouncer();
     private Policeman policeman = new PolicemanImpl();
@@ -8,11 +8,11 @@ public class CoronaDesinfector {
     public void start(Room room) {
         announcer.announce("Начинаем дезинфекцию, всем покинуть помещение!");
         policeman.makePeopleLeaveRoom();
-        desinfect(room);
+        disinfect(room);
         announcer.announce("Можете зайти обратно!");
     }
 
-    public void desinfect(Room room) {
+    public void disinfect(Room room) {
         System.out.println("Дезинфецируем...");
     }
 }
