@@ -1,7 +1,5 @@
 package com.example;
 
-import java.sql.SQLOutput;
-
 public class PolicemanImpl implements Policeman {
 
     @Override
