@@ -6,13 +6,13 @@ public class CoronaDisinfection {
     private Policeman policeman = ObjectFactory.getInstance().createObject(Policeman.class);
 
     public void start(Room room) {
-        announcer.announce("Начинаем дезинфекцию, всем покинуть помещение!");
+        announcer.announce("Starting disinfection! Everyone please leave the room!");
         policeman.makePeopleLeaveRoom();
         disinfect(room);
-        announcer.announce("Можете зайти обратно!");
+        announcer.announce("Everyone can go back to the room!");
     }
 
     public void disinfect(Room room) {
-        System.out.println("Дезинфецируем...");
+        System.out.println("Disinfecting!...");
     }
 }
